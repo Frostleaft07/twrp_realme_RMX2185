@@ -1,1 +1,4 @@
+ro.adb.secure=0
+ro.mediatek.platform=MT6765
+ro.vendor.mediatek.platform=MT6765
 ro.product.product.device=RMX2185
